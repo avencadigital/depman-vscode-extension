@@ -1,11 +1,11 @@
 <h1 align="center">Dep-Man • Dependency Manager</h1>
 
 <p align="center">
-  <img src="https://pack-man.tech/logos/npm.svg" alt="npm" height="32">
+  <img src="https://depman.cloud/logos/npm.svg" alt="npm" height="32">
   &nbsp;&nbsp;
-  <img src="https://pack-man.tech/logos/pypi.svg" alt="PyPI" height="32">
+  <img src="https://depman.cloud/logos/pypi.svg" alt="PyPI" height="32">
   &nbsp;&nbsp;
-  <img src="https://pack-man.tech/logos/pub.svg" alt="Pub" height="32">
+  <img src="https://depman.cloud/logos/pub.svg" alt="Pub" height="32">
 </p>
 
 <p align="center">
